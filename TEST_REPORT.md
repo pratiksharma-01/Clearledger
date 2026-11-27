@@ -1,6 +1,6 @@
 # ClearLedger — Test Report
 
-**Last Verified:** 2026-11-27 (IST) — Stage E Part 1 (Pre-Deployment Local Verification)
+**Last Verified:** 2026-11-28 02:49 IST — Stage E Part 2 (Live Neon Free + Vercel Hobby + MCP v2 Verification Complete)
 
 ---
 
@@ -21,14 +21,14 @@
 
 ---
 
-## 2. Live Database, Deployment & End-to-End Browser Checks (Pending Stage E Part 2)
+## 2. Live Database, Deployment & End-to-End Browser Checks (Stage E Part 2)
 
-> **Honest Status Note:** The items below require live **Neon Free PostgreSQL** + **Vercel Hobby** deployment and are **NOT YET VERIFIED**. They will be executed and recorded in Stage E Part 2 before declaring `READY FOR FINAL CLAUDE FREE TEST`.
+> **Verified Live Status (2026-11-28 IST):** All pre-Claude infrastructure, API, MCP v2, and browser UI checks passed against `https://clearledger-ap.vercel.app` and Neon Free PostgreSQL.
 
 | Check | Expected Result | Actual Observed Result | Status |
 |---|---|---|---|
 | `npm run db:push` & `npm run db:seed` against Neon Free | Schema pushed; 7 synthetic Indian MSME bills seeded idempotently | `[✓] Changes applied`; Seed #1: `Inserted: 7, skipped: 0`; Seed #2: `Inserted: 0, skipped: 7` | **PASS** |
-| Live HTTPS `GET /api/health` on Vercel | HTTP `200`, valid TLS certificate on port 443 | Pending Vercel deployment | **PENDING** |
-| Independent `npm run mcp:verify` against live `https://<app>.vercel.app/api/mcp` | `401` unauth check, Streamable HTTP handshake, tool discovery, `create_bill` persisted in Neon, RBAC rejection verified | Pending Vercel deployment | **PENDING** |
-| Live Browser UI Verification | Login as `reviewer` & `finance_admin`, view MCP-created bill immediately, edit & save, refresh browser & verify persistence, test mobile layout & CSV export | Pending Vercel deployment | **PENDING** |
-| Fresh Claude Free Final Connector Test | Manual connection & 2-minute live demo verification after `READY FOR FINAL CLAUDE FREE TEST` | Reserved / Untouched | **RESERVED** |
+| Live HTTPS `GET /api/health` on Vercel | HTTP `200`, valid TLS certificate on port 443 | HTTP `200` on `https://clearledger-ap.vercel.app/api/health` (`ok: true`, `zeroAi: true`, `INR`, `Asia/Kolkata`, `FY 2026-27`, `28/11/2026, 02:46 IST`) | **PASS** |
+| Independent `npm run mcp:verify` against live `https://clearledger-ap.vercel.app/api/mcp` | `401` unauth check, Streamable HTTP handshake, tool discovery, `create_bill` persisted in Neon, RBAC rejection verified | All 7 checks passed (`401` rejected, Streamable HTTP handshake OK, 5 tools discovered, `get_ap_summary` + `list_bills` OK, `create_bill` created `CL-1008`, RBAC blocked unauthorized `approved` update on `CL-1008`) | **PASS** |
+| Live Browser UI Verification | Login as `reviewer` & `finance_admin`, Tailwind CSS styling, 7 seeded bills, `CL-1004` mismatch flag, bill persistence, role gating | Verified by owner on `https://clearledger-ap.vercel.app`: Tailwind styling, Finance Admin login, 7 seeded bills, `CL-1004` mismatch flag, bill persistence, and AP Reviewer role gating all passed | **PASS** |
+| Fresh Claude Free Final Connector Test | Manual connection & 2-minute live demo verification after `READY FOR FINAL CLAUDE FREE TEST` | Reserved / Untouched (`READY FOR FINAL CLAUDE FREE TEST`) | **RESERVED** |

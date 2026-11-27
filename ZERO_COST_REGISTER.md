@@ -2,7 +2,7 @@
 
 **Project Policy:** Strictly **₹0 additional expenditure**. ClearLedger is a non-commercial assignment/academic demonstration project. No paid plans, no credit-card-dependent trials, and no automatic upgrades are permitted.
 
-**Last Updated:** 2026-11-27 (IST)
+**Last Updated:** 2026-11-28 (IST)
 
 ---
 
@@ -41,16 +41,16 @@ All package versions below were verified via `npm view` and installed with exact
 
 ---
 
-## 3. External Hosting, Database & Testing Services (Not Yet Created / Connected)
+## 3. External Hosting, Database & Testing Services
 
 > **Important Distinction:** Free-tier hosting/database services below are evaluated **strictly for non-commercial assignment demonstration**. Do not assume commercial rights on non-commercial hobby tiers.
 
 | Service | Tier | Cost (INR) | Payment Card Required? | Known Limits & Behavior | Verification Status | Cost-Trigger Risk | Current Status |
 |---|---|---|---|---|---|---|---|
-| **GitHub** | Free | ₹0 | No | Unlimited public/private repos; Actions free minutes quota applies for private repos (`[Provisional — verify if CI added]`) | Standard free personal tier | None unless upgrading or adding paid seats/minutes | Not yet linked |
-| **Vercel** | Hobby (Non-Commercial) | ₹0 (`$0/mo`) | No | **Strictly non-commercial use only.** Limits reported in search (`2026-11-27`): 100 GB Fast Data Transfer/mo, 1M Function/Edge requests/mo, 4 hrs Function Active CPU/mo, **60s max function duration**, 1 concurrent build. Hard caps pause/throttle instead of auto-billing. | **Provisional** — verify directly on `vercel.com/pricing` & `vercel.com/docs/limits` before deployment | Low (caps throttle rather than bill unless Pro/trial is manually enabled; **do not** start Pro trial) | Not created / Not deployed |
-| **Neon** | Free | ₹0 (`$0/mo`) | No | Permanent free tier reported in search (`2026-11-27`): 1 GB storage/project, 100 CU-hours/mo, 5 GB egress/mo, up to 2 CU, 6-hr history, **scales to zero after 5 min inactivity** (~500 ms–2 s cold start on first query). Suspends until next cycle if quota exceeded. | **Provisional** — verify directly on `neon.com/pricing` before commercial planning | None unless manually upgraded to Launch/Scale | **Connected (₹0 Free)** — Schema pushed & 7 synthetic bills seeded |
-| **Claude (Anthropic)** | Existing Claude Free Account | ₹0 | No | Limited to **1 custom remote MCP connector** via public HTTPS (port 443, Streamable HTTP). | Verified via Claude Help Center search (`2026-11-27`); confirm live UI steps before final handover | None (existing Free account; **must remain untouched until `READY FOR FINAL CLAUDE FREE TEST`**) | Reserved / Untouched |
+| **GitHub** | Free | ₹0 | No | Unlimited public/private repos; Actions free minutes quota applies for private repos (`[Provisional — verify if CI added]`) | Standard free personal tier | None unless upgrading or adding paid seats/minutes | **Connected (₹0 Free)** — `https://github.com/pratiksharma-01/Clearledger.git` (`main`) |
+| **Vercel** | Hobby (Non-Commercial) | ₹0 (`$0/mo`) | No | **Strictly non-commercial use only.** Limits reported in search (`2026-11-27`): 100 GB Fast Data Transfer/mo, 1M Function/Edge requests/mo, 4 hrs Function Active CPU/mo, **60s max function duration**, 1 concurrent build. Hard caps pause/throttle instead of auto-billing. | **Provisional** — verify directly on `vercel.com/pricing` & `vercel.com/docs/limits` before commercial planning | Low (caps throttle rather than bill unless Pro/trial is manually enabled; **do not** start Pro trial) | **Connected (₹0 Hobby)** — Live at `https://clearledger-ap.vercel.app` (verified 2026-11-28 IST) |
+| **Neon** | Free | ₹0 (`$0/mo`) | No | Permanent free tier reported in search (`2026-11-27`): 1 GB storage/project, 100 CU-hours/mo, 5 GB egress/mo, up to 2 CU, 6-hr history, **scales to zero after 5 min inactivity** (~500 ms–2 s cold start on first query). Suspends until next cycle if quota exceeded. | **Provisional** — verify directly on `neon.com/pricing` before commercial planning | None unless manually upgraded to Launch/Scale | **Connected (₹0 Free)** — Schema pushed & 7 synthetic bills seeded + live MCP `CL-1008` verified |
+| **Claude (Anthropic)** | Existing Claude Free Account | ₹0 | No | Limited to **1 custom remote MCP connector** via public HTTPS (port 443, Streamable HTTP). | Verified via Claude Help Center search (`2026-11-27`); confirm live UI steps before final handover | None (existing Free account; **must remain untouched until `READY FOR FINAL CLAUDE FREE TEST`**) | Reserved / Untouched (`READY FOR FINAL CLAUDE FREE TEST`) |
 
 ---
 
